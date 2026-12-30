@@ -626,5 +626,39 @@
   "pays": [
    "États-Unis"
   ]
+ },
+ {
+  "annee": 2026,
+  "mois": 12,
+  "titre": "Wild Horse Nine",
+  "realisateur": "Martin McDonagh",
+  "genre": "Thriller",
+  "pays": [
+   "États-Unis",
+   "Royaume-Uni",
+   "Chili"
+  ]
+ },
+ {
+  "annee": 2026,
+  "mois": 12,
+  "titre": "Dune : Troisième partie",
+  "realisateur": "Denis Villeneuve",
+  "genre": "Science-fiction",
+  "pays": [
+   "États-Unis"
+  ]
+ },
+ {
+  "annee": 2026,
+  "mois": 12,
+  "titre": "Paper Tiger",
+  "realisateur": "James Gray",
+  "genre": "Thriller",
+  "pays": [
+   "États-Unis",
+   "Italie",
+   "Brésil"
+  ]
  }
 ]
